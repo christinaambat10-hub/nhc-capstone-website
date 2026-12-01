@@ -32,3 +32,6 @@ Added all seven in-progress objectives, configured workflow details, AI Builder 
 
 
 Update: Included Milestone 2 slide 11 environment comparison and slide 12 next validation checklist. References specifically to the restricted TEST environment have been excluded; all five preliminary QA test results remain.
+
+## December 2026 Milestone 3 update
+Added final prototype objectives, four workflows, model evaluation, seven successful QA scenarios, administrative interface, regression notes and handoff. Milestone 3 opens by default; earlier milestones are preserved as historical snapshots. No new private test recordings or operational documents are published. Final acceptance and production activation are not claimed.
